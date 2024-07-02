@@ -1,0 +1,1 @@
+## Authentication answers the question, "Are you who you say you are ?" Authorization, "What action ca you perform?"
